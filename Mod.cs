@@ -27,7 +27,6 @@ public class TarcoinDailies(
     IEnumerable<IRuntimePatch> patches,
     ISptLogger<TarcoinDailies> logger,
     InventoryConfig inventoryConfig,
-    PaymentHelper paymentHelper,
     JsonUtil jsonUtil,
     ModHelper modHelper
 
