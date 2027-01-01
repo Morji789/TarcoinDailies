@@ -200,8 +200,12 @@ public class RedeemRewardsPatch : AbstractPatch
     }
 
     [PatchPrefix]
-    public static void Prefix(IEnumerable<Item>? items, MongoId sessionId)
+    public static void Prefix(IEnumerable<Item>? items, MongoId sessionId, MessageType messageType)
     {
+        if (messageType != MessageType.QuestSuccess)
+        {
+            return;
+        }
         if (items is null)
         {
             return;
